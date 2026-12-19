@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ميزانك | Mizanak · قريبًا</title>
+<meta name="description" content="ميزانك: نظام واحد لمتجرك الأونلاين في مصر. الأوردرات، شركات الشحن، تحصيل الكاش، المخزون وصافي الربح في مكان واحد. قريبًا.">
+<meta name="theme-color" content="#0B2F2E">
+<link rel="canonical" href="https://mizanak.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mizanak.app/">
+<meta property="og:title" content="ميزانك | Mizanak · قريبًا">
+<meta property="og:description" content="انت تبيع… وميزانك يدير. نظام واحد لمتجرك الأونلاين: الأوردرات، الشحن والتحصيل، المخزون والأرباح.">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F4C4A'/%3E%3Cg fill='none' stroke='%23D9B46A' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M32 14v34M20 48h24M14 22h36M14 22l-6 14h12zM50 22l-6 14h12z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Mizanak","alternateName":"ميزانك","url":"https://mizanak.app/","email":"hello@mizanak.app"}
+</script>
+<style>
+  :root{
+    --bg-1:#082524; --bg-2:#0F4C4A; --ink:#F4EFE4; --muted:#B9CBC6;
+    --gold:#D9B46A; --gold-2:#A9823F; --mint:#7CC4B9; --line:rgba(244,239,228,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:"Readex Pro",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1100px 600px at 85% -10%, rgba(124,196,185,.18), transparent 60%),
+      radial-gradient(900px 500px at 0% 110%, rgba(217,180,106,.14), transparent 60%),
+      linear-gradient(160deg, var(--bg-2), var(--bg-1) 70%);
+    min-height:100vh; display:flex; flex-direction:column;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before{ /* faint ledger grid */
+    content:""; position:fixed; inset:0; pointer-events:none;
+    background-image:linear-gradient(var(--line) 1px, transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+    background-size:56px 56px; opacity:.35;
+    mask-image:radial-gradient(circle at 50% 40%, #000 0%, transparent 75%);
+  }
+  header,main,footer{position:relative;width:100%;max-width:1040px;margin:0 auto;padding:0 24px}
+  header{display:flex;align-items:center;justify-content:space-between;padding-top:28px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+  .brand svg{width:40px;height:40px}
+  .brand b{font-size:1.35rem;font-weight:700;letter-spacing:.2px}
+  .brand span{font-size:.85rem;color:var(--muted);font-weight:300;direction:ltr}
+  .badge{
+    border:1px solid rgba(217,180,106,.5); color:var(--gold);
+    padding:6px 14px; border-radius:999px; font-size:.85rem; font-weight:600;
+    background:rgba(217,180,106,.08)
+  }
+  main{flex:1;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:48px;padding-bottom:48px}
+  h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.15;font-weight:700;letter-spacing:-.5px}
+  h1 em{font-style:normal;color:var(--gold)}
+  .lead{margin-top:20px;font-size:clamp(1.05rem,2vw,1.25rem);line-height:1.9;color:var(--muted);max-width:34rem}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;list-style:none}
+  .chips li{
+    padding:8px 14px;border-radius:12px;font-size:.92rem;
+    background:rgba(244,239,228,.06);border:1px solid var(--line)
+  }
+  .en{direction:ltr;text-align:left;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+  .en p{color:var(--muted);line-height:1.7;font-size:1rem;max-width:34rem}
+  .en p strong{color:var(--ink);font-weight:600}
+  .cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:30px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+    background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#1B1407;
+    font-weight:700;padding:14px 22px;border-radius:14px;font-size:1rem;
+    box-shadow:0 10px 30px rgba(217,180,106,.25);transition:transform .2s ease, box-shadow .2s ease
+  }
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(217,180,106,.35)}
+  .btn:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+  .mail{color:var(--muted);font-size:.95rem;direction:ltr}
+  .mail a{color:var(--ink);text-decoration:none;border-bottom:1px dashed rgba(244,239,228,.4)}
+  .scale{width:100%;max-width:380px;justify-self:center}
+  .scale .beam{transform-origin:200px 120px;animation:tilt 6s ease-in-out infinite}
+  .scale .pan-l{transform-origin:80px 120px;animation:level 6s ease-in-out infinite}
+  .scale .pan-r{transform-origin:320px 120px;animation:level 6s ease-in-out infinite}
+  @keyframes tilt{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+  @keyframes level{0%,100%{transform:rotate(4deg)}50%{transform:rotate(-4deg)}}
+  footer{padding-bottom:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:.85rem}
+  footer span:last-child{direction:ltr}
+  @media (max-width:820px){
+    main{grid-template-columns:1fr;gap:28px;padding-top:28px}
+    .scale{max-width:240px;order:-1}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .scale .beam,.scale .pan-l,.scale .pan-r{animation:none}
+  }
+</style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/" aria-label="ميزانك Mizanak">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0F4C4A" stroke="rgba(217,180,106,.5)"/><g fill="none" stroke="#D9B46A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 14v34M20 48h24M14 22h36M14 22l-6 14h12zM50 22l-6 14h12z"/></g></svg>
+      <div><b>ميزانك</b><br><span>Mizanak</span></div>
+    </a>
+    <span class="badge">قريبًا · Coming soon</span>
+  </header>
+
+  <main>
+    <section>
+      <h1>انت تبيع…<br><em>وميزانك</em> يدير</h1>
+      <p class="lead">نظام واحد لمتجرك الأونلاين في مصر: الأوردرات، شركات الشحن، تحصيل الكاش، المخزون، وصافي ربحك الحقيقي. كله قدامك في مكان واحد.</p>
+      <ul class="chips" aria-label="مميزات ميزانك">
+        <li>ربط Shopify</li>
+        <li>الشحن والتحصيل</li>
+        <li>تسويات الكاش</li>
+        <li>المخزون والتغليف</li>
+        <li>الأرباح والمصاريف</li>
+      </ul>
+
+      <div class="en">
+        <p><strong>You sell. Mizanak runs the rest.</strong> One back office for Egyptian online stores: orders, couriers, COD collections, stock and real profit, all in one place.</p>
+      </div>
+
+      <div class="cta">
+        <a class="btn" href="mailto:hello@mizanak.app?subject=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AC%D8%B1%D8%A8%20%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%83">عايز تجرّبه أول ما ينزل؟ كلّمنا</a>
+        <span class="mail">Early access: <a href="mailto:hello@mizanak.app">hello@mizanak.app</a></span>
+      </div>
+    </section>
+
+    <svg class="scale" viewBox="0 0 400 360" role="img" aria-label="ميزان">
+      <defs>
+        <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="40" y1="100" x2="360" y2="320"><stop offset="0" stop-color="#E8C987"/><stop offset="1" stop-color="#A9823F"/></linearGradient>
+      </defs>
+      <circle cx="200" cy="180" r="160" fill="rgba(124,196,185,.06)" stroke="rgba(244,239,228,.10)"/>
+      <path d="M200 120 V300" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M140 310 H260" stroke="url(#g)" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="200" cy="112" r="12" fill="url(#g)"/>
+      <g class="beam">
+        <path d="M80 120 H320" stroke="url(#g)" stroke-width="8" stroke-linecap="round"/>
+        <g class="pan-l">
+          <path d="M80 120 L50 205 M80 120 L110 205" stroke="rgba(232,201,135,.7)" stroke-width="2.5"/>
+          <path d="M40 205 H120 Q80 245 40 205Z" fill="url(#g)"/>
+          <text x="80" y="196" text-anchor="middle" font-family="Readex Pro, sans-serif" font-size="20" fill="#F4EFE4">٪</text>
+        </g>
+        <g class="pan-r">
+          <path d="M320 120 L290 205 M320 120 L350 205" stroke="rgba(232,201,135,.7)" stroke-width="2.5"/>
+          <path d="M280 205 H360 Q320 245 280 205Z" fill="url(#g)"/>
+          <text x="320" y="196" text-anchor="middle" font-family="Readex Pro, sans-serif" font-size="18" fill="#F4EFE4">ج.م</text>
+        </g>
+      </g>
+    </svg>
+  </main>
+
+  <footer>
+    <span>© 2026 ميزانك · صُنع في مصر</span>
+    <span>mizanak.app</span>
+  </footer>
+</body>
+</html>
